@@ -1,0 +1,15 @@
+{
+  "name": "mustang-basketball-academy",
+  "version": "1.0.0",
+  "description": "Sitio web Mustang Basketball Academy",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && echo 'Build listo. Nginx sirve desde dist/'"
+  },
+  "devDependencies": {
+    "vite": "^2.9.0"
+  }
+}
