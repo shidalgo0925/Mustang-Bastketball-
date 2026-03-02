@@ -25,8 +25,7 @@ MustangBaskAca/
 │       ├── lightbox.js
 │       └── form.js
 ├── public/
-│   ├── images/
-│   └── videos/
+│   └── images/
 └── dist/               # Output del build (para producción)
 ```
 
